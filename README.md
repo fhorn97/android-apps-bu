@@ -1,3 +1,5 @@
+> Previously: `android-apps-bu`
+
 # Android Apps — Mobile Development
 
 Collection of Android applications built during CS501 Mobile Application Development at Boston University.
